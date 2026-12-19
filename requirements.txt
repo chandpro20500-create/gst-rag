@@ -1,0 +1,5 @@
+pypdf
+fastembed
+numpy
+groq
+python-dotenv
