@@ -1,0 +1,5 @@
+.env
+index_*/
+rag_pdfs/
+__pycache__/
+*.npy
